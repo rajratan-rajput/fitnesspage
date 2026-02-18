@@ -22,7 +22,6 @@ built using **HTML, CSS, and JavaScript**
 
 <br/>
 
-![Raj's GitHub stats](https://github-readme-stats.vercel.app/api?username=rajratan-rajput&show_icons=true&theme=tokyonight)
 
 </div>
 
